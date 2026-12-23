@@ -32,6 +32,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 002 | 历史 · 华人移民与社会 | [百年未变的“金山梦”：华人海外谋生与种族偏见](history/modern-gold-mountain-dream/) |
 | 003 | 哲学 · 佛学 · 禅宗 | [一碗免费面，几重执著？从禅宗思想看0元面馆](philosophy/zero-yuan-noodle-shop/) |
 | 004 | 哲学 · 教育 | [教育的目的：让人成为自己](philosophy/education-as-purpose/) |
+| 005 | 哲学 · 儒释道 · 人生思考 | [从鱼之乐到致良知：人如何在纷扰的生活中重新安顿自己的心](philosophy/fish-joy-and-conscience/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
