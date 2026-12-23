@@ -43,15 +43,26 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 .
 ├── index.html
 ├── README.md
-└── history/
-    ├── late-qing-reform/
-    │   └── index.html
-    └── modern-gold-mountain-dream/
-        └── index.html
+├── history/
+│   ├── late-qing-reform/
+│   │   └── index.html
+│   └── modern-gold-mountain-dream/
+│       └── index.html
+└── philosophy/
+    ├── zero-yuan-noodle-shop/
+    ├── education-as-purpose/
+    ├── fish-joy-and-conscience/
+    └── from-merit-to-liberation/
+        ├── index.html
+        └── images/
+            ├── cover.svg
+            ├── structure.svg
+            └── erosion.svg
 ```
 
 - `index.html`：项目首页与文章目录
-- `history/`：历史主题文章\n- `philosophy/`：哲学、佛学、教育与思想讨论
+- `history/`：历史主题文章
+- `philosophy/`：哲学、佛学、教育与思想讨论
 - `README.md`：项目介绍、内容原则和维护说明
 
 ## 发布方式
