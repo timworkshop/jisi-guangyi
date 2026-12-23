@@ -31,6 +31,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 001 | 历史 · 近代中国 | [晚清改革与中国现代国家转型](history/late-qing-reform/) |
 | 002 | 历史 · 华人移民与社会 | [百年未变的“金山梦”：华人海外谋生与种族偏见](history/modern-gold-mountain-dream/) |
 | 003 | 哲学 · 佛学 · 禅宗 | [一碗免费面，几重执著？从禅宗思想看0元面馆](philosophy/zero-yuan-noodle-shop/) |
+| 004 | 哲学 · 教育 | [教育的目的：让人成为自己](philosophy/education-as-purpose/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
@@ -48,7 +49,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 ```
 
 - `index.html`：项目首页与文章目录
-- `history/`：历史主题文章\n- `philosophy/`：哲学、佛学与思想讨论
+- `history/`：历史主题文章\n- `philosophy/`：哲学、佛学、教育与思想讨论
 - `README.md`：项目介绍、内容原则和维护说明
 
 ## 发布方式
