@@ -29,6 +29,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 编号 | 主题 | 文章 |
 |---|---|---|
 | 001 | 历史 · 近代中国 | [晚清改革与中国现代国家转型](history/late-qing-reform/) |
+| 002 | 历史 · 华人移民与社会 | [从金山梦到平安回家：华人海外谋生与种族偏见](history/modern-gold-mountain-dream/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
@@ -38,12 +39,15 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 .
 ├── index.html
 ├── README.md
-└── articles/
-    └── 001-late-qing-reform.html
+└── history/
+    ├── late-qing-reform/
+    │   └── index.html
+    └── modern-gold-mountain-dream/
+        └── index.html
 ```
 
 - `index.html`：项目首页与文章目录
-- `history/`：历史主题文章\n  - `late-qing-reform/`：晚清改革与中国现代国家转型专题页面
+- `history/`：历史主题文章
 - `README.md`：项目介绍、内容原则和维护说明
 
 ## 发布方式
