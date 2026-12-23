@@ -28,7 +28,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 
 | 编号 | 主题 | 文章 |
 |---|---|---|
-| 001 | 历史 · 近代中国 | [晚清改革与中国现代国家转型](articles/001-late-qing-reform.html) |
+| 001 | 历史 · 近代中国 | [晚清改革与中国现代国家转型](history/late-qing-reform/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
@@ -43,7 +43,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 ```
 
 - `index.html`：项目首页与文章目录
-- `articles/`：独立文章页面
+- `history/`：历史主题文章\n  - `late-qing-reform/`：晚清改革与中国现代国家转型专题页面
 - `README.md`：项目介绍、内容原则和维护说明
 
 ## 发布方式
