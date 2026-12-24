@@ -49,6 +49,13 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 │   │   └── index.html
 │   └── modern-gold-mountain-dream/
 │       └── index.html
+├── geopolitics/
+│   └── taiwan-strait-strategic-interplay/
+│       ├── index.html
+│       └── images/
+│           ├── regional-network.svg
+│           ├── sea-routes.svg
+│           └── diplomatic-dialogue.svg
 └── philosophy/
     ├── zero-yuan-noodle-shop/
     ├── education-as-purpose/
