@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#203b32"/><stop offset="1" stop-color="#101f1b"/></linearGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#b38b4d"/><stop offset="1" stop-color="#e5cf9b"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#07110e" flood-opacity=".28"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0L0 6L8 3Z" fill="#d4bb83"/></marker>
+ <style>
+ .title{font: bold 43px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#f4ead4}
+ .sub{font:22px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#c8c2ae}
+ .head{font:bold 27px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#f3e5c5}
+ .body{font:21px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#d5d8cd}
+ .small{font:17px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#b8c1b5}
+ .num{font:bold 19px Arial,sans-serif;fill:#1d342c}
+ </style>
+</defs>
+<rect width="1600" height="1180" fill="url(#bg)"/>
+<path d="M0 890Q350 760 690 900T1600 850V1180H0Z" fill="#263f35" opacity=".5"/>
+<path d="M0 1000Q400 890 780 1010T1600 960" fill="none" stroke="#9a895f" stroke-width="2" opacity=".35"/>
+<text x="800" y="82" text-anchor="middle" class="title">生命是一场跨越六道的修行游戏</text>
+<text x="800" y="124" text-anchor="middle" class="sub">生命运行、因果相续与觉悟解脱的思想模型</text>
+<rect x="300" y="166" width="1000" height="112" rx="18" fill="#315044" stroke="#b89559" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="355" cy="222" r="24" fill="url(#gold)"/><text x="355" y="229" text-anchor="middle" class="num">一</text>
+<text x="410" y="211" class="head">生命的起点</text><text x="410" y="247" class="body">过去业力 · 现实环境 · 众多因缘</text>
+<path d="M800 280V316" stroke="#d4bb83" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="328" width="1000" height="112" rx="18" fill="#29463b" stroke="#8f9a7b" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="355" cy="384" r="24" fill="url(#gold)"/><text x="355" y="391" text-anchor="middle" class="num">二</text>
+<text x="410" y="373" class="head">生命的认知机制</text><text x="410" y="409" class="body">八识 · 认知 · 分别 · 习气</text>
+<path d="M800 442V478" stroke="#d4bb83" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="490" width="1000" height="132" rx="18" fill="#315044" stroke="#b89559" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="355" cy="556" r="24" fill="url(#gold)"/><text x="355" y="563" text-anchor="middle" class="num">三</text>
+<text x="410" y="535" class="head">生命流转的动力</text><text x="410" y="575" class="body">无明 → 爱 → 取 → 有</text><text x="410" y="603" class="small">十二因缘的简化示意，并非完整次第</text>
+<path d="M800 624V660" stroke="#d4bb83" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="672" width="1000" height="112" rx="18" fill="#29463b" stroke="#8f9a7b" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="355" cy="728" r="24" fill="url(#gold)"/><text x="355" y="735" text-anchor="middle" class="num">四</text>
+<text x="410" y="717" class="head">业力与因果相续</text><text x="410" y="753" class="body">行为造业 · 种子生现行 · 现行熏种子</text>
+<path d="M800 786V822" stroke="#d4bb83" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="180" y="834" width="1240" height="124" rx="18" fill="#315044" stroke="#b89559" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="238" cy="896" r="24" fill="url(#gold)"/><text x="238" y="903" text-anchor="middle" class="num">五</text>
+<text x="292" y="880" class="head">不同的生命处境 · 六道</text>
+<g class="body" text-anchor="middle"><text x="365" y="923">天道</text><text x="535" y="923">阿修罗道</text><text x="705" y="923">人道</text><text x="875" y="923">畜生道</text><text x="1045" y="923">饿鬼道</text><text x="1215" y="923">地狱道</text></g>
+<path d="M800 960V989" stroke="#d4bb83" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="180" y="1000" width="1240" height="112" rx="18" fill="#4b4b37" stroke="#d7bd82" stroke-width="2" filter="url(#shadow)"/>
+<text x="800" y="1043" text-anchor="middle" class="head">六、觉醒与修行：改变生命的方向</text>
+<text x="800" y="1080" text-anchor="middle" class="body">善知识 · 经典 · 反思 · 戒定慧 · 信解行证</text>
+<path d="M1420 1056H1490V222H1310" fill="none" stroke="#d4bb83" stroke-width="3" stroke-dasharray="8 9" marker-end="url(#arrow)" opacity=".8"/>
+<text x="1480" y="640" transform="rotate(-90 1480 640)" text-anchor="middle" class="small">修行介入流转过程，改变因缘与方向</text>
+<text x="800" y="1150" text-anchor="middle" class="small">七、走向觉悟与解脱：断除无明 · 转识成智 · 自觉觉他</text>
+</svg>
