@@ -35,6 +35,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 005 | 哲学 · 儒释道 · 人生思考 | [从鱼之乐到致良知：人如何在纷扰的生活中重新安顿自己的心](philosophy/fish-joy-and-conscience/) |
 | 006 | 哲学 · 佛学 · 宗教观察 | [从求福到求解脱：汉传佛教的世俗化困境与《六祖坛经》的警示](philosophy/from-merit-to-liberation/) |
 | 007 | 国际关系 · 区域安全 | [台海局势中的大国战略博弈：中美俄朝之间的利益交织与战略选择](geopolitics/taiwan-strait-strategic-interplay/) |
+| 008 | 哲学 · 佛学 · 人生思考 | [生命是一场跨越六道的修行游戏](philosophy/six-realms-life-game/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
@@ -60,12 +61,14 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
     ├── zero-yuan-noodle-shop/
     ├── education-as-purpose/
     ├── fish-joy-and-conscience/
-    └── from-merit-to-liberation/
-        ├── index.html
-        └── images/
-            ├── cover.svg
-            ├── structure.svg
-            └── erosion.svg
+    ├── from-merit-to-liberation/
+    │   ├── index.html
+    │   └── images/
+    │       ├── cover.svg
+    │       ├── structure.svg
+    │       └── erosion.svg
+    └── six-realms-life-game/
+        └── index.html
 ```
 
 - `index.html`：项目首页与文章目录
