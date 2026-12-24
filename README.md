@@ -34,6 +34,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 004 | 哲学 · 教育 | [教育的目的：让人成为自己](philosophy/education-as-purpose/) |
 | 005 | 哲学 · 儒释道 · 人生思考 | [从鱼之乐到致良知：人如何在纷扰的生活中重新安顿自己的心](philosophy/fish-joy-and-conscience/) |
 | 006 | 哲学 · 佛学 · 宗教观察 | [从求福到求解脱：汉传佛教的世俗化困境与《六祖坛经》的警示](philosophy/from-merit-to-liberation/) |
+| 007 | 国际关系 · 区域安全 | [台海局势中的大国战略博弈：中美俄朝之间的利益交织与战略选择](geopolitics/taiwan-strait-strategic-interplay/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
 
