@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" rx="24" fill="#f5f1e8"/>
+<text x="500" y="66" text-anchor="middle" fill="#28332c" font-size="32" font-family="Noto Serif SC,serif">历史实践的延续与改变</text>
+<g font-family="Noto Serif SC,serif" text-anchor="middle">
+<rect x="300" y="112" width="400" height="86" rx="14" fill="#26352d"/><text x="500" y="148" fill="#f7f1e4" font-size="25">前人的实践活动</text><text x="500" y="178" fill="#d7c49a" font-size="16">创造制度、关系与现实条件</text>
+<path d="M500 198V246" stroke="#b18a4a" stroke-width="4"/><path d="M489 235L500 248L511 235" fill="none" stroke="#b18a4a" stroke-width="4"/>
+<rect x="300" y="252" width="400" height="86" rx="14" fill="#fffdf8" stroke="#b18a4a" stroke-width="2"/><text x="500" y="288" fill="#28332c" font-size="25">当代人的既定条件</text><text x="500" y="318" fill="#686b61" font-size="16">成为后来者无法绕开的历史起点</text>
+<path d="M500 338V386" stroke="#b18a4a" stroke-width="4"/><path d="M489 375L500 388L511 375" fill="none" stroke="#b18a4a" stroke-width="4"/>
+<rect x="300" y="392" width="400" height="86" rx="14" fill="#26352d"/><text x="500" y="428" fill="#f7f1e4" font-size="25">当代人的实践活动</text><text x="500" y="458" fill="#d7c49a" font-size="16">继承、选择、改变并创造新的条件</text>
+<path d="M500 478V520" stroke="#b18a4a" stroke-width="4"/><path d="M489 509L500 522L511 509" fill="none" stroke="#b18a4a" stroke-width="4"/>
+<text x="500" y="565" fill="#8d382d" font-size="23">新的社会条件，成为下一代人的起点</text>
+</g></svg>
