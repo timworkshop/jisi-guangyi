@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" rx="24" fill="#f5f1e8"/>
+<path d="M0 410 Q160 360 280 405 T540 395 T780 410 T1000 380 V560 H0Z" fill="#d9dfd2"/>
+<path d="M0 450 Q190 400 350 445 T690 430 T1000 440" fill="none" stroke="#8e9d87" stroke-width="3"/>
+<path d="M80 370 L270 150 L410 345 L545 190 L760 385Z" fill="#c4cbbd"/>
+<path d="M270 150 L330 245 L292 232 L270 265 L242 232 L211 246Z" fill="#f9f6ed"/>
+<path d="M545 190 L615 285 L574 270 L545 300 L518 269 L485 282Z" fill="#f9f6ed"/>
+<path d="M0 475 Q180 445 360 472 T720 465 T1000 468" fill="none" stroke="#536c69" stroke-width="8" opacity=".7"/>
+<path d="M100 480 Q240 455 360 480 T620 475 T900 480" fill="none" stroke="#fffdf8" stroke-width="3"/>
+<g font-family="Noto Serif SC,serif" text-anchor="middle">
+<text x="500" y="78" fill="#28332c" font-size="32">顺道而行，齐物而观</text>
+<text x="245" y="520" fill="#536451" font-size="23">老子 · 顺道</text>
+<text x="755" y="520" fill="#536451" font-size="23">庄子 · 齐物</text>
+</g></svg>
