@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<rect width="1000" height="430" rx="24" fill="#f5f1e8"/>
+<text x="500" y="64" text-anchor="middle" fill="#28332c" font-size="30" font-family="Noto Serif SC,serif">仁 · 安 · 乐：生命境界的递进</text>
+<g font-family="Noto Serif SC,serif" text-anchor="middle">
+<rect x="95" y="125" width="220" height="190" rx="18" fill="#26352d"/>
+<text x="205" y="205" fill="#f7f1e4" font-size="58">仁</text><text x="205" y="260" fill="#d7c49a" font-size="20">生命的根本方向</text>
+<path d="M330 220H390" stroke="#b18a4a" stroke-width="5"/><path d="M377 207L393 220L377 233" fill="none" stroke="#b18a4a" stroke-width="5"/>
+<rect x="400" y="125" width="220" height="190" rx="18" fill="#fffdf8" stroke="#b18a4a" stroke-width="2"/>
+<text x="510" y="205" fill="#28332c" font-size="58">安</text><text x="510" y="260" fill="#686b61" font-size="20">生命真正有所归属</text>
+<path d="M635 220H695" stroke="#b18a4a" stroke-width="5"/><path d="M682 207L698 220L682 233" fill="none" stroke="#b18a4a" stroke-width="5"/>
+<rect x="705" y="125" width="220" height="190" rx="18" fill="#26352d"/>
+<text x="815" y="205" fill="#f7f1e4" font-size="58">乐</text><text x="815" y="260" fill="#d7c49a" font-size="20">不为得失轻易动摇</text>
+<text x="500" y="370" fill="#8d382d" font-size="18">哲学上的贯通，不是经典原文中的固定公式</text>
+</g></svg>
