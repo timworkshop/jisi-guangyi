@@ -36,6 +36,7 @@ GitHub 仓库：<https://github.com/timworkshop/jisi-guangyi>
 | 006 | 哲学 · 佛学 · 宗教观察 | [从求福到求解脱：汉传佛教的世俗化困境与《六祖坛经》的警示](philosophy/from-merit-to-liberation/) |
 | 007 | 国际关系 · 区域安全 | [台海局势中的大国战略博弈：中美俄朝之间的利益交织与战略选择](geopolitics/taiwan-strait-strategic-interplay/) |
 | 008 | 哲学 · 佛学 · 人生思考 | [生命是一场跨越六道的修行游戏](philosophy/six-realms-life-game/) |
+| 010 | 哲学 · 佛学 · 禅宗 | [相由心生，还是心由相生？](philosophy/mind-and-form/) |
 | 009 | 哲学 · 儒释道 · 马克思哲学 | [从本性到心安：人在世界中如何安顿自己的生命](philosophy/from-nature-to-inner-peace/) |
 
 后续文章将按主题与收录顺序继续添加，并在首页更新目录。
